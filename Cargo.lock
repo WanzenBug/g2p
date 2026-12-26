@@ -216,7 +216,7 @@ dependencies = [
 
 [[package]]
 name = "g2gen"
-version = "1.2.2"
+version = "1.2.3"
 dependencies = [
  "g2poly",
  "proc-macro2",
@@ -226,7 +226,7 @@ dependencies = [
 
 [[package]]
 name = "g2p"
-version = "1.2.2"
+version = "1.2.3"
 dependencies = [
  "criterion",
  "g2gen",
@@ -239,7 +239,7 @@ dependencies = [
 
 [[package]]
 name = "g2poly"
-version = "1.2.2"
+version = "1.2.3"
 
 [[package]]
 name = "galois_2p8"
