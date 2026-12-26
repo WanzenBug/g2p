@@ -31,6 +31,8 @@
 //! assert_eq!(s, g2poly::G2Poly(0b101));
 //! ```
 
+#![no_std]
+
 use core::{cmp, fmt, ops};
 
 /// Main type exported by this library
@@ -478,7 +480,10 @@ impl G2Poly {
 
 #[cfg(test)]
 mod tests {
+    extern crate std;
+
     use super::*;
+    use std::format;
 
     #[test]
     fn test_debug_format() {
